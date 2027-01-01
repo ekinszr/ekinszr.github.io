@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ekin Sözer | Academic CV</title>
+<meta name="description" content="Academic CV of Ekin Sözer, with research on blind and low-vision people and AI-infused services, publications, projects and experience.">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+a{color:#1a1a1a}a:hover{color:#444}
+h1,h2,h3,p{margin:0;text-wrap:pretty}
+h1,h2{text-wrap:balance}
+li>span:last-child{flex:1 1 220px;min-width:0}
+ul{margin:0;padding:0;list-style:none}
+li{display:flex;flex-wrap:wrap;gap:2px 24px;padding:11px 0;border-top:1px solid #d2d2ce}
+li span:first-child{width:112px;flex:none;color:#55554f}
+h2{font-size:26px;line-height:34px;font-weight:600}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.cats{position:relative}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cat{aspect-ratio:1;border:0;padding:0;border-radius:10px;cursor:zoom-in;filter:grayscale(1);transition:filter .4s}
+.cat:hover,.cat:focus-visible{filter:none}
+.cat:focus-visible,.cat-bar button:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
+.cat-view{position:fixed;inset:0;z-index:2;box-sizing:border-box;padding:16px;display:flex;flex-direction:column;gap:12px;background:#ececea}
+.cat-view[hidden]{display:none}
+#sheet-cats .cat-big{flex:1;min-height:0;width:100%;height:100%;aspect-ratio:auto;object-fit:contain;margin:0;border-radius:0}
+.cat-bar{display:flex;justify-content:center;align-items:center;gap:12px}
+.cat-bar button{font:inherit;min-width:44px;min-height:36px;border:1px solid #d2d2ce;border-radius:999px;background:#f7f7f5;color:#1a1a1a;cursor:pointer}
+.cat-close{padding:0 14px}
+.gal-open{font:inherit;font-weight:600;min-height:44px;margin-top:16px;padding:0 4px;border:0;background:none;color:inherit;cursor:pointer}
+.gal-open span{padding:0 2px 1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/100% 11px}
+body.dark .gal-open span{background-size:100% 5px;padding-bottom:5px}
+.gal{columns:2;column-gap:8px}
+.gal button{display:block;width:100%;margin:0 0 8px;padding:0;border:0;background:none;cursor:zoom-in;break-inside:avoid}
+#sheet-cats .gal img{display:block;width:100%;height:auto;aspect-ratio:auto;margin:0;border-radius:12px}
+.gal-open:focus-visible,.gal button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media (max-width:520px){.gal{columns:1}}
+@media (max-width:520px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-reduced-motion:reduce){.cat{transition:none}}
+h3{font-size:17px;line-height:26px;font-weight:600}
+.ng-t{display:inline-flex;align-items:center;text-decoration:none;font:inherit;font-weight:600;min-height:44px;padding:4px 10px;border:0;background:none;color:inherit;cursor:pointer}
+.ng-t:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;font-size:16px}
+.links a{display:inline-flex;align-items:center;gap:8px;min-height:36px}
+.links i{font-size:20px}
+.roles{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;min-height:30px;font-size:16px;color:#44443f}
+.roles button{font:inherit;border:0;border-radius:8px;background:none;color:inherit;padding:0 8px;cursor:pointer}
+.roles button:disabled{cursor:auto}
+.roles button:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.d{margin:4px 0 24px;color:#44443f}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);column-gap:24px}
+.cards article{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0;align-content:start}
+.cards article>*{align-self:start}
+.cards .more{justify-self:start}
+.cards .sum{margin-bottom:12px}
+.cards img,.patch{width:100%;aspect-ratio:4/3;border-radius:16px}
+.cards img{display:block;object-fit:cover;object-position:50% 38%}
+.cards h3{margin:4px 0 0}
+.cards .k{margin-top:14px;font-size:14px;color:#55554f}
+.patch{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);overflow:hidden}
+.patch span:nth-child(4n+1){background:#d9c3b5}.patch span:nth-child(4n+2){background:#b7c9bd}
+.patch span:nth-child(4n+3){background:#dccb9f}.patch span:nth-child(4n){background:#bcc6d6}
+.patch span:nth-child(3n){border-radius:50% 0}
+@media (max-width:620px){.cards{grid-template-columns:1fr}.cards article+article{margin-top:24px}}
+.links a,.links a:hover,nav a,nav a:hover{color:#1a1a1a;text-decoration:none}
+.links a{position:relative;isolation:isolate;padding:0 4px}
+.links a::after{content:"";position:absolute;z-index:-1;left:-2px;right:-2px;bottom:3px;height:11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat 0 0/100% 100%}
+nav a span,nav button span{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/0 11px;padding:0 2px 1px;transition:background-size .45s ease}
+nav a:hover span,nav a:focus-visible span,nav button:hover span,nav button:focus-visible span,nav button[aria-expanded="true"] span{background-size:100% 11px}
+.links a:focus-visible,nav a:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){nav a span,nav button span{transition:none}}
+#publications a,#publications a:hover{color:#1a1a1a;text-decoration:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/100% 11px;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:2px}
+#role,.cat-bar button{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E");background-repeat:no-repeat;transition:background-size .45s ease}
+#role{background-position:center bottom;background-size:0 11px}
+#role:enabled:hover,#role:enabled:focus-visible{background-size:100% 11px}
+.cat-bar button{background-position:center bottom 5px;background-size:0 9px}
+.cat-bar button:hover,.cat-bar button:focus-visible{background-size:70% 9px}
+.cat{position:relative}
+.cat::after{content:"";position:absolute;left:12%;right:12%;bottom:8px;height:11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/0 100%;transition:background-size .45s ease}
+.cat:hover::after,.cat:focus-visible::after{background-size:100% 100%}
+#publications a:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){#role,.cat-bar button,.cat::after{transition:none}}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
+.cue{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:50%}
+.cue:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.cue svg{animation:cue 1.8s ease-in-out infinite}}
+@keyframes cue{50%{transform:translateY(6px)}}
+@media print{.cue{display:none}}
+.rv.in{opacity:1;transform:none}
+@media print{.rv{opacity:1;transform:none}}
+.pub{display:grid;grid-template-columns:112px 1fr;gap:8px 24px;padding-top:24px;border-top:1px solid #d2d2ce}
+.pub-side{color:#55554f}
+.pub h3{font-size:19px;line-height:28px;margin-bottom:14px}
+.pub p+p{margin-top:6px}
+.pub .pub-v{font-size:14px;line-height:22px;color:#55554f}
+.pub .pub-d{margin-top:14px}
+body.dark .pub-side,body.dark .pub .pub-v{color:#b4b4ad}
+body.dark .pub{border-color:#43433e}
+@media (max-width:520px){.pub{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){
+header>*{animation:rise .8s ease both}
+header>h1{animation-delay:.12s}header>.roles{animation-delay:.24s}header>.links{animation-delay:.36s}header>nav{animation-delay:.48s}
+header>img{animation-name:pop}
+.cards img{transition:transform 1.4s ease}
+.cards article:not(.in) img{transform:scale(1.08)}
+.cards article{overflow:hidden}
+.in .patch span,.cats.in .cat{animation:pop .6s ease backwards}
+.patch span:nth-child(4n+2),.cat:nth-child(4n+2){animation-delay:.1s}
+.patch span:nth-child(4n+3),.cat:nth-child(4n+3){animation-delay:.2s}
+.patch span:nth-child(4n),.cat:nth-child(4n){animation-delay:.3s}
+}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes pop{from{opacity:0;transform:scale(.85)}}
+body{background:#f7f7f5}
+.mode{position:fixed;top:26px;right:26px;z-index:5;width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid #d2d2ce;border-radius:50%;background:#f7f7f5;color:#1a1a1a;cursor:pointer}
+.mode:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.mode .sun,.mode .shades{transform-origin:12px 12px;transition:transform .5s ease,opacity .5s ease}
+.mode .shades{opacity:0;transform:translateY(-8px)}
+.dark .mode .sun{opacity:0;transform:scale(.4) rotate(90deg)}
+.dark .mode .shades{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.mode .sun,.mode .shades{transition:none}}
+.up{position:fixed;right:26px;bottom:26px;z-index:5;width:44px;height:44px;display:grid;place-items:center;border:1px solid #d2d2ce;border-radius:50%;background:#f7f7f5;color:#1a1a1a;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+.up.show{opacity:1;visibility:visible}
+.up svg{position:relative}
+.up::after{content:"";position:absolute;left:8px;right:8px;bottom:6px;height:9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/0 100%;transition:background-size .45s ease}
+.up:hover::after,.up:focus-visible::after{background-size:100% 100%}
+.up:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
+body.dark .up{background:#2c2c29;border-color:#43433e!important}
+body.dark .up::after{height:4px}
+@media (max-width:520px){.up{right:16px;bottom:16px}}
+@media (prefers-reduced-motion:reduce){.up,.up::after{transition:none}}
+@media print{.up{display:none}}
+body.dark{background:#161615;color-scheme:dark}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+body.fade,body.fade *{transition:background-color .5s ease,color .5s ease,border-color .5s ease!important}
+body.dark>div,body.dark #experience,body.dark #skills,body.dark #training{background:#161615!important;color:#f0f0ec!important}
+body.dark header,body.dark #research,body.dark #publications,body.dark #education,body.dark #beyond,body.dark .cat-view{background:#222220!important}
+body.dark a,body.dark .mode{color:#f0f0ec!important}
+body.dark li span:first-child,body.dark .cards .k,body.dark .d,body.dark .roles,body.dark footer,body.dark p[style*="color"]{color:#b4b4ad!important}
+body.dark li,body.dark nav,body.dark .mode,body.dark .cat-bar button{border-color:#43433e!important}
+body.dark .mode,body.dark .cat-bar button{background-color:#2c2c29;color:#f0f0ec}
+body.dark :focus-visible{outline-color:#f0f0ec!important}
+body.dark .links a::after{bottom:0;height:5px}
+body.dark nav a span{padding-bottom:5px;background-size:0 5px}
+body.dark nav a:hover span,body.dark nav a:focus-visible span{background-size:100% 5px}
+body.dark #publications a{background-size:100% 5px;padding-bottom:5px}
+body.dark nav button span{padding-bottom:5px;background-size:0 5px}
+body.dark nav button:hover span,body.dark nav button:focus-visible span,body.dark nav button[aria-expanded="true"] span{background-size:100% 5px}
+body.dark .cat-bar button{background-size:0 4px}
+body.dark .cat-bar button:hover,body.dark .cat-bar button:focus-visible{background-size:70% 4px}
+.cards article{position:relative}
+.more{font:inherit;font-weight:600;min-height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+.more::after{content:"";position:absolute;inset:0;border-radius:16px}
+.more span{padding:0 2px 1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/100% 11px}
+.more:focus-visible{outline:none}
+.more:focus-visible::after,.sheet-x:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
+html:has(.sheet[open]){overflow:hidden}
+.sheet{box-sizing:border-box;width:calc(100% - 24px);max-width:840px;height:calc(100% - 40px);max-height:none;margin:40px auto 0;padding:0 24px 64px;border:0;border-radius:28px 28px 0 0;background:#f7f7f5;color:#1a1a1a;font:16px/26px Inter,sans-serif;overflow:auto;overscroll-behavior:contain}
+.sheet::backdrop{background:rgba(0,0,0,.45)}
+.sheet[open]{animation:sheet .45s cubic-bezier(.2,.8,.2,1)}
+.sheet.out{animation:sheet .3s ease reverse forwards}
+@keyframes sheet{from{transform:translateY(100%)}}
+.sheet-bar{position:sticky;top:0;display:flex;justify-content:flex-end;padding:16px 0 8px;background:inherit}
+.sheet-x{font:inherit;min-height:44px;padding:0 18px;border:1px solid #d2d2ce;border-radius:999px;background:none;color:inherit;cursor:pointer}
+.sheet-body{max-width:624px;min-height:100vh;margin:0 auto}
+.sheet{transition:width .35s ease,max-width .35s ease,height .35s ease,margin .35s ease,border-radius .35s ease}
+.sheet.full{width:100%;max-width:100%;height:100%;margin-top:0;border-radius:0}
+@media (prefers-reduced-motion:reduce){.sheet{transition:none}}
+.sheet-body img,.sheet-body .patch{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 38%;border-radius:16px;margin-bottom:24px}
+.sheet-body h2{margin:4px 0 12px}
+.sheet-body h3{margin:24px 0 0}
+.sheet .k{margin:0;font-size:14px;color:#55554f}
+body.dark .sheet{background:#222220;color:#f0f0ec}
+body.dark .sheet-x{border-color:#43433e!important}
+body.dark .more span{background-size:100% 5px;padding-bottom:5px}
+@media (prefers-reduced-motion:reduce){.sheet[open],.sheet.out{animation:none}}
+:is(#sheet-share,#sheet-thesis) img,:is(#sheet-share,#sheet-thesis) video{display:block;width:100%;height:auto;aspect-ratio:auto;margin:0;border-radius:12px;object-fit:cover}
+:is(#sheet-share,#sheet-thesis) .wide{margin-bottom:16px}
+:is(#sheet-share,#sheet-thesis) h3{margin:36px 0 8px}
+:is(#sheet-share,#sheet-thesis) .q{font-size:19px;line-height:29px}
+:is(#sheet-share,#sheet-thesis) dl{display:grid;grid-template-columns:112px 1fr;gap:6px 16px;margin:20px 0 0}
+:is(#sheet-share,#sheet-thesis) dt{color:#55554f}:is(#sheet-share,#sheet-thesis) dd{margin:0}
+:is(#sheet-share,#sheet-thesis) .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px;align-items:start}
+:is(#sheet-share,#sheet-thesis) .row>img{aspect-ratio:3/4}
+:is(#sheet-share,#sheet-thesis) .row.two{grid-template-columns:repeat(2,1fr)}:is(#sheet-share,#sheet-thesis) .row.two>img{aspect-ratio:8/5;object-position:50% 0}
+:is(#sheet-share,#sheet-thesis) figure{margin:0}:is(#sheet-share,#sheet-thesis) figure img{aspect-ratio:1}
+:is(#sheet-share,#sheet-thesis) figcaption{margin-top:6px;font-size:14px;line-height:20px}
+:is(#sheet-share,#sheet-thesis) video{margin-top:8px;aspect-ratio:16/9;background:#000}
+:is(#sheet-share,#sheet-thesis) .out{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px}
+:is(#sheet-share,#sheet-thesis) .out a{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600;text-decoration:none}
+:is(#sheet-share,#sheet-thesis) .out span{padding:0 2px 1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/100% 11px}
+:is(#sheet-share,#sheet-thesis) a:focus-visible,:is(#sheet-share,#sheet-thesis) video:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+body.dark :is(#sheet-share,#sheet-thesis) .k,body.dark :is(#sheet-share,#sheet-thesis) dt{color:#b4b4ad!important}
+body.dark :is(#sheet-share,#sheet-thesis) .out span{background-size:100% 5px;padding-bottom:5px}
+#sheet-share .row.four{grid-template-columns:repeat(4,1fr)}
+@media (max-width:520px){#sheet-share .row.four{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){:is(#sheet-share,#sheet-thesis) .row{grid-template-columns:1fr 1fr}:is(#sheet-share,#sheet-thesis) .row.two{grid-template-columns:1fr}:is(#sheet-share,#sheet-thesis) dl{grid-template-columns:1fr;gap:0}:is(#sheet-share,#sheet-thesis) dd{margin-bottom:10px}}
+#sheet-thesis .sheet-body>img{aspect-ratio:16/9;object-position:50% 38%;margin-bottom:16px}
+#sheet-thesis video{aspect-ratio:16/9}
+#sheet-thesis h2{font-size:22px;line-height:30px}
+.tk-filter{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;margin-bottom:20px}
+.tk-filter button{font:inherit;min-height:44px;padding:0 8px;border:0;background:none;color:inherit;cursor:pointer}
+.tk-filter span{padding:0 2px 1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/0 11px;transition:background-size .45s ease}
+.tk-filter button:hover span,.tk-filter button:focus-visible span,.tk-filter [aria-pressed="true"] span{background-size:100% 11px}
+.tk-filter button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+body.dark .tk-filter span{padding-bottom:5px;background-size:0 5px}
+body.dark .tk-filter button:hover span,body.dark .tk-filter button:focus-visible span,body.dark .tk-filter [aria-pressed="true"] span{background-size:100% 5px}
+.tk{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;text-align:left}
+.tk article{border:1px solid rgba(128,128,128,.35);border-radius:16px;padding:20px}
+.tk h3{margin:8px 0 12px}
+.tk ul{display:flex;flex-wrap:wrap;gap:6px}
+.tk li{display:block;padding:4px 12px;border:1px solid #d2d2ce;border-radius:18px;font-size:14px;line-height:20px;transition:opacity .3s}
+.tk li.dim{opacity:.25}
+.tk .tools,.tk-more{color:#55554f;font-size:14px;line-height:22px}
+.tk .tools{margin-top:14px}
+.tk-more{margin-top:20px}
+body.dark .tk .tools,body.dark .tk-more{color:#b4b4ad}
+@media (max-width:520px){.tk{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.tk li,.tk-filter span{transition:none}}
+.kit{text-align:left}
+.kit article{display:grid;grid-template-columns:240px 1fr;column-gap:32px;align-items:center;padding:24px 0;border-top:1px solid rgba(128,128,128,.35)}
+.kit article:last-child{border-bottom:1px solid rgba(128,128,128,.35)}
+.kit h3{grid-row:1/span 2;justify-self:start;margin:0;padding-bottom:4px;font-size:42px;line-height:48px;background:linear-gradient(#d4ff00,#d4ff00) left bottom/100% 5px no-repeat}
+.kit p{grid-column:2;margin:0;font-size:17px;line-height:27px}
+.kit .tools{margin-top:6px;font-size:13px;line-height:20px;color:#55554f}
+body.dark .kit .tools{color:#b4b4ad}
+@media (max-width:620px){.kit article{grid-template-columns:1fr;row-gap:12px}.kit h3{grid-row:auto;font-size:34px;line-height:40px}.kit p{grid-column:1}}
+#sheet-thesis .flow{margin:20px 0 0;padding:0;list-style:none}
+#sheet-thesis .flow li{border:0;padding-top:0;display:flex;gap:14px;align-items:center;position:relative;padding-bottom:18px;font-size:15px;line-height:21px}
+#sheet-thesis .flow li:not(:last-child)::before{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:rgba(128,128,128,.35)}
+#sheet-thesis .flow .dot{flex:none;box-sizing:border-box;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#d4ff00;color:#1a1a1a!important}
+#sheet-thesis dl+p{margin-top:16px}
+#sheet-thesis .flow+h3{margin-top:24px}
+#sheet-thesis .flow .dot{background:radial-gradient(circle at 32% 28%,#f4ffb0,#d4ff00 55%,#b7dc00);box-shadow:0 4px 0 #8fac00,0 8px 12px rgba(0,0,0,.18)}
+#sheet-thesis tr>:last-child{padding-right:12px}
+#sheet-thesis .sheet-body p+p{margin-top:12px}
+#sheet-thesis .flow li.loop{display:block}
+#sheet-thesis .flow li.loop>p{margin:0 0 10px;font-size:14px;font-weight:600}
+#sheet-thesis .flow li.loop>ol{margin:0;padding:14px 14px 0;list-style:none;border:2px dashed #8fac00;border-radius:18px}
+#sheet-thesis .flow li.loop>ol li:last-child{padding-bottom:16px}
+#sheet-thesis .flow li.loop::before{display:none}
+@media (max-width:520px){#sheet-thesis .pair,#sheet-thesis .dims{grid-template-columns:1fr}}
+#sheet-thesis .paper{margin:8px 0 0}
+#sheet-thesis .paper a{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600}
+#sheet-thesis .paper a{text-decoration:none}
+#sheet-thesis .paper a span{padding:0 2px 1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath fill='%23d4ff00' d='M1 8C18 4 40 3 62 3.5C78 3.8 90 2 99 3C97 5 99 6 95 7C78 7 55 7.5 36 9C24 10 10 11.5 2 11C4 10 0 9.5 1 8Z'/%3E%3C/svg%3E") no-repeat left bottom/100% 11px}
+body.dark #sheet-thesis .paper a span{background-size:100% 5px;padding-bottom:5px}
+#sheet-thesis .flow{margin-top:12px}
+#sheet-thesis .flow .dot{background:none;box-shadow:none;border:1.5px solid rgba(128,128,128,.55);color:inherit!important}
+#sheet-thesis .flow li.loop>ol{border:1.5px dashed rgba(128,128,128,.55)}
+#sheet-thesis .flow+h3{margin-top:24px}
+#sheet-share .clips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+#sheet-share .clips video{margin:0;aspect-ratio:1;background:#000}
+#sheet-share .clips-toggle{font:inherit;font-size:14px;font-weight:600;min-height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer;text-decoration:underline}
+#sheet-share .sheet-body img.poster{width:60%;margin:16px auto 0}
+#sheet-share .sheet-body p+p{margin-top:12px}
+:is(#sheet-share,#sheet-thesis) .sheet-body>p:not([class]){font-size:17px;line-height:29px;margin:0 0 20px}
+:is(#sheet-share,#sheet-thesis) .sheet-body>dl{margin:20px 0 32px;row-gap:12px;line-height:25px}
+:is(#sheet-share,#sheet-thesis) .sheet-body>h2{margin-bottom:8px}
+:is(#sheet-share,#sheet-thesis) .sheet-body>h3{margin:44px 0 16px}
+#sheet-share .clips{margin-top:32px}
+@media (max-width:520px){:is(#sheet-share,#sheet-thesis) .sheet-body>dl{row-gap:2px}:is(#sheet-share,#sheet-thesis) dd{margin-bottom:12px}}
+#research .ri{display:grid;grid-template-columns:260px 1fr;column-gap:24px;padding:11px 0;border-top:1px solid rgba(128,128,128,.35)}
+#research .ri h3{margin:0;font-size:16px;line-height:22px}
+#research .ri p{margin:0;font-size:14px;line-height:22px}
+@media (max-width:620px){#research .ri{grid-template-columns:1fr;row-gap:2px}}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+</head>
+<body id="top">
+<button type="button" class="mode" aria-label="Dark mode" aria-pressed="false"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><g class="sun"><circle cx="12" cy="12" r="5" fill="currentColor" stroke="none"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></g><g class="shades" stroke-linejoin="round"><path fill="currentColor" d="M3 9h7.5v2.5a3.75 3.75 0 0 1-7.5 0zM13.5 9H21v2.5a3.75 3.75 0 0 1-7.5 0z"/><path d="M10.5 10q1.5-1.2 3 0M3 9L1.5 7.5M21 9l1.5-1.5"/></g></svg></button>
+<script>
+(function(){
+var b=document.querySelector('.mode');
+function set(d){document.body.classList.toggle('dark',d);b.setAttribute('aria-pressed',d);}
+try{set(localStorage.getItem('mode')==='dark');}catch(e){}
+var timer;
+b.addEventListener('click',function(){
+var d=!document.body.classList.contains('dark');
+function go(){set(d);try{localStorage.setItem('mode',d?'dark':'light');}catch(e){}}
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){go();return;}
+if(!document.startViewTransition){document.body.classList.add('fade');go();clearTimeout(timer);timer=setTimeout(function(){document.body.classList.remove('fade');},600);return;}
+var q=b.getBoundingClientRect(),x=q.left+q.width/2,y=q.top+q.height/2,r=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+document.startViewTransition(go).ready.then(function(){
+document.documentElement.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+r+'px at '+x+'px '+y+'px)']},{duration:650,easing:'ease-in-out',pseudoElement:'::view-transition-new(root)'});
+}).catch(function(){});
+});
+})();
+</script>
+<div style="width:100%;background:#f7f7f5;color:#1a1a1a;font-family:Inter,sans-serif;font-size:18px;line-height:29px">
+  
+
+  <header style="width:calc(100% - 32px);max-width:992px;margin:16px auto 0;box-sizing:border-box;min-height:calc(100vh - 32px);min-height:calc(100svh - 32px);border-radius:28px;background:#ececea;padding:clamp(56px,9vw,96px) 24px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center">
+    <img src="media/portrait.jpg" alt="Ekin Sözer" style="margin-top:auto;width:128px;height:128px;border-radius:50%;object-fit:cover">
+    <h1 style="font-size:clamp(40px,7vw,52px);line-height:1.15;font-weight:600;letter-spacing:-.02em">Ekin Sözer</h1>
+    
+    <div class="roles">
+      <span class="sr">Psychologist, Mixed Methods Researcher, User Researcher</span>
+      <button type="button" id="role" aria-label="Stop or resume the changing titles" disabled>Psychologist · Mixed Methods Researcher · User Researcher</button>
+    </div>
+    
+    <p class="links"><a href="mailto:ekinsozer@gmail.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a><a href="https://www.linkedin.com/in/ekins%C3%B6zer" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><a href="https://scholar.google.com/citations?user=zLHh_dUAAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a><a href="https://www.researchgate.net/profile/Ekin-Soezer" target="_blank" rel="noopener"><i class="ai ai-researchgate" aria-hidden="true"></i>ResearchGate</a><a href="https://github.com/ekinszr" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></p>
+    <nav aria-label="Main" style="align-self:stretch;margin-top:auto;padding-top:12px;border-top:1px solid #d2d2ce;display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:4px clamp(12px,6vw,72px);font-size:16px">
+      <a class="ng-t" href="#research"><span>Research</span></a>
+      <a class="ng-t" href="#education"><span>Background</span></a>
+      <a class="ng-t" href="#about"><span>About me</span></a>
+    </nav>
+    <a class="cue" href="#about" aria-label="Scroll down to About"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+  </header>
+
+  <section id="about" aria-labelledby="about-title" style="padding:clamp(56px,9vw,88px) 24px">
+    <div style="max-width:624px;margin:0 auto;font-size:16px;line-height:26px;font-size:18px;line-height:30px;text-align:center">
+      <h2 id="about-title" style="margin:0 0 20px">About</h2>
+      <p>I study how blind and low-vision people interact with AI-infused services. My work bridges accessibility, human-AI interaction, and cognitive aspects of UX through mixed methods such as usability testing, semi-structured interviews and usability scales.</p>
+    </div>
+  </section>
+
+  <section id="research" aria-labelledby="ri-title" style="background:#ececea;padding:clamp(40px,6vw,56px) 24px">
+    <div style="max-width:624px;margin:0 auto;font-size:16px;line-height:26px">
+      <h2 id="ri-title" style="margin:0 0 16px;text-align:center">Research Interests</h2>
+      <div class="ri">
+        <h3>Inclusive Design and Accessibility</h3>
+        <p class="d">How products and services can work for people with different abilities.</p>
+      </div>
+      <div class="ri">
+        <h3>Human-AI Interaction</h3>
+        <p class="d">How people use, understand and trust AI-infused systems.</p>
+      </div>
+      <div class="ri">
+        <h3>Cognitive Aspects of UX</h3>
+        <p class="d">How perception and memory shape the experience of an interface.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications" style="background:#ececea;padding:clamp(56px,9vw,88px) 24px">
+    <div style="max-width:624px;margin:0 auto;font-size:16px;line-height:26px">
+      <h2 style="margin:0px 0 20px">Publications</h2>
+      <article class="pub">
+        <div class="pub-side">2026</div>
+        <div>
+          <h3>Blind and Low Vision Users’ Experience with AI-Infused Banking Chatbots: AI-Specific Experience Dimensions and System Usability</h3>
+          <p><strong>Sözer, E.</strong>, &amp; Karapars, Z. G.</p>
+          <p class="pub-v">In M. Zallio (Ed.), <em>Human Factors in Accessibility, Assistive Technology and Digital Environments</em> (Vol. 202, pp. 40–49). AHFE International.</p>
+          <p class="pub-d"><a href="https://doi.org/10.54941/ahfe1007295" style="overflow-wrap:anywhere" target="_blank" rel="noopener">doi.org/10.54941/ahfe1007295</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="pr-title" style="padding:clamp(56px,9vw,88px) 24px">
+    <div style="max-width:720px;margin:0 auto;font-size:16px;line-height:26px">
+      <h2 id="pr-title" style="margin:0 0 28px;text-align:center">Projects</h2>
+      <div class="cards">
+        <article>
+          <img src="media/project-study.jpg" alt="Video camera on a tripod on a meeting room table, set up to record a study session">
+          <p class="k">Preliminary research · AHFE 2026</p>
+          <h3>AI Banking Chatbot Experiences</h3>
+          <p class="d sum">How blind and low vision adults use AI banking chatbots, studied through usability tests and semi-structured interviews.</p>
+          <p class="d">Advised by Dr. Zeynep G. Karapars</p>
+          <button type="button" class="more" data-sheet="sheet-thesis" aria-haspopup="dialog" aria-label="View project AI Banking Chatbot Experiences"><span>View project</span></button>
+        </article>
+        <article>
+          <img src="media/card.jpg" alt="The finished Kırkyama: handwritten pieces tied together on a wire grid" loading="lazy">
+          <p class="k">Research project · In progress</p>
+          <h3>Share to Sustain</h3>
+          <p class="d sum">Exploring how people recognise and share everyday sustainability practices.</p>
+          <p class="d">Supervised by Prof. Dr. Şebnem Timur, Assoc. Prof. Dr. Luca Orlandi</p>
+          <button type="button" class="more" data-sheet="sheet-share" aria-haspopup="dialog" aria-label="View project Share to Sustain"><span>View project</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" style="background:#f7f7f5;padding:clamp(56px,9vw,88px) 24px">
+    <div style="max-width:624px;margin:0 auto;font-size:16px;line-height:26px">
+      <h2 style="margin:0px 0 20px">Education</h2>
+      <ul>
+        <li><span>2023–2027<br>(expected)</span><span><strong>M.Sc. Design, Technology and Society</strong><br>Özyeğin University, Istanbul, Türkiye<br>Full merit-based scholarship</span></li>
+        <li><span>2015–2019</span><span><strong>B.Sc. Psychology</strong><br>Toros University, Mersin, Türkiye</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience" style="background:#ececea;padding:clamp(56px,9vw,88px) 24px">
+    <div style="max-width:624px;margin:0 auto;font-size:16px;line-height:26px">
+      <h2 style="margin:0px 0 20px">Research experience</h2>
+      <ul>
+        <li><span>2026–present</span><span><strong>Graduate Researcher</strong>, Özyeğin University</span></li>
+        <li><span>2025–present</span><span><strong>UX and Accessibility Researcher</strong> (freelance)</span></li>
+      </ul>
+      <h2 style="margin:48px 0 20px">Corporate Work Experience</h2>
+      <ul>
+        <li><span>2023–2025</span><span><strong>SaaS Customer Success Manager</strong>, Enocta</span></li>
+        <li><span>2022–2023</span><span><strong>Training Manager</strong>, Pargesoft</span></li>
+        <li><span>2020–2022</span><span><strong>Psychologist</strong>, Toros University</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills" style="background:#f7f7f5;padding:clamp(56px,9vw,88px) 24px">
+    <div style="max-width:624px;margin:0 auto;font-size:16px;line-height:26px">
+      <h2 style="margin:0px 0 20px">Methods and tools</h2>
+      <ul>
+        <li><span>Qualitative</span><span>Usability testing, accessibility and screen-reader evaluation, semi-structured interviews, thematic analysis, contextual inquiry, heuristic evaluation, user flow, journey and affinity mapping, personas</span></li>
+        <li><span>Quantitative</span><span>Survey design and analysis, behavioral metrics analysis, experimental design</span></li>
+        <li><span>Tools</span><span>MAXQDA, Atlas.ti, Power BI, Excel, Figma, Lovable, Miro</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="training" style="background:#f7f7f5;padding:0 24px clamp(56px,9vw,88px)">
+    <div style="max-width:624px;margin:0 auto;font-size:16px;line-height:26px">
+      <h2 style="margin:0 0 20px">Selected training</h2>
+      <ul>
+        <li><span>2026</span><span>Service Design: How to Design Integrated Service Experiences, IxDF</span></li>
+        <li><span>2026</span><span>Personas and User Research, IxDF</span></li>
+        <li><span>2026</span><span>Perception and Memory in HCI and UX, IxDF</span></li>
+        <li><span>2023</span><span>Data Analyst Bootcamp (Behavioral Segmentation and Journey Analytics), Miuul &amp; VBO</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="beyond" aria-labelledby="beyond-title" style="background:#ececea;padding:clamp(56px,9vw,88px) 24px;text-align:center">
+    <div style="max-width:624px;margin:0 auto;font-size:16px;line-height:26px">
+      <h2 id="beyond-title" style="margin:0 0 8px">Personal Interests</h2>
+      <p style="margin:0 0 8px;color:#44443f">I photograph street animals in Istanbul, mostly cats, and I run a small YouTube channel where I share short videos of them.</p>
+      <p class="links" style="margin:0 0 24px"><a href="https://youtube.com/@catporti" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l5-2.8z"/></svg>YouTube</a></p>
+      <div class="cats">
+        <div class="cat-grid">
+        <button type="button" class="cat" data-sheet="sheet-cats" data-i="0" aria-haspopup="dialog" style="background:#d2d2ce url(media/cat-2.jpg) center/cover" aria-label="Enlarge photo of a black and white cat on a yellow bench below a wall showing the Braille alphabet"></button>
+        <button type="button" class="cat" data-sheet="sheet-cats" data-i="1" aria-haspopup="dialog" style="background:#d2d2ce url(media/cat-3.jpg) center/cover" aria-label="Enlarge photo of a grey tabby sitting on a motorcycle seat by the sea at sunset"></button>
+        <button type="button" class="cat" data-sheet="sheet-cats" data-i="2" aria-haspopup="dialog" style="background:#d2d2ce url(media/cat-8.jpg) center/cover" aria-label="Enlarge photo of a close-up of a tortoiseshell cat looking up into the camera"></button>
+        <button type="button" class="cat" data-sheet="sheet-cats" data-i="3" aria-haspopup="dialog" style="background:#d2d2ce url(media/gull-1.jpg) center/cover" aria-label="Enlarge photo of a seagull standing on a rock in the Bosphorus, with the bridge behind it"></button>
+        </div>
+        <button type="button" class="gal-open" data-sheet="sheet-cats" aria-haspopup="dialog"><span>View gallery</span></button>
+      </div>
+    </div>
+  </section>
+
+  <footer style="padding:24px 24px 48px;text-align:center;font-size:14px;color:#55554f"><p class="links" style="margin:0 0 16px"><a href="mailto:ekinsozer@gmail.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a><a href="https://www.linkedin.com/in/ekins%C3%B6zer" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><a href="https://scholar.google.com/citations?user=zLHh_dUAAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a><a href="https://www.researchgate.net/profile/Ekin-Soezer" target="_blank" rel="noopener"><i class="ai ai-researchgate" aria-hidden="true"></i>ResearchGate</a><a href="https://github.com/ekinszr" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></p>© 2026 Ekin Sözer</footer>
+  <dialog class="sheet" id="sheet-cats" aria-labelledby="sc-title">
+    <div class="sheet-bar"><button type="button" class="sheet-x">Close</button></div>
+    <div class="sheet-body">
+      <h2 id="sc-title">Street animals of Istanbul</h2>
+      <div class="gal">
+        <button type="button" data-i="0"><img src="media/cat-2.jpg" width="1050" height="1400" loading="lazy" alt="A black and white cat on a yellow bench below a wall showing the Braille alphabet"></button>
+        <button type="button" data-i="1"><img src="media/cat-3.jpg" width="900" height="1200" loading="lazy" alt="A grey tabby sitting on a motorcycle seat by the sea at sunset"></button>
+        <button type="button" data-i="2"><img src="media/cat-8.jpg" width="900" height="1200" loading="lazy" alt="Close-up of a tortoiseshell cat looking up into the camera"></button>
+        <button type="button" data-i="3"><img src="media/gull-1.jpg" width="1050" height="1400" loading="lazy" alt="A seagull standing on a rock in the Bosphorus, with the bridge behind it"></button>
+        <button type="button" data-i="4"><img src="media/cat-1.jpg" width="675" height="1200" loading="lazy" alt="A cat asleep on the keypad shelf of a cash machine"></button>
+        <button type="button" data-i="5"><img src="media/cat-13.jpg" width="1050" height="1400" loading="lazy" alt="A ginger and white cat on a wall, looking back over its shoulder"></button>
+        <button type="button" data-i="6"><img src="media/cat-4.jpg" width="767" height="1400" loading="lazy" alt="A ginger cat leaping down from an old window"></button>
+        <button type="button" data-i="7"><img src="media/rabbit-1.jpg" width="1050" height="1400" loading="lazy" alt="A black and white rabbit peeking over a garden wall"></button>
+        <button type="button" data-i="8"><img src="media/cat-20.jpg" width="1050" height="1400" loading="lazy" alt="A black and white cat sitting on a wooden floor beside a café counter"></button>
+        <button type="button" data-i="9"><img src="media/cat-9.jpg" width="1050" height="1400" loading="lazy" alt="A black and white cat on the shore rocks, facing the sea under a pink sunset"></button>
+        <button type="button" data-i="10"><img src="media/cat-10.jpg" width="1050" height="1400" loading="lazy" alt="A ginger and white cat sitting on a rock by the sea at night"></button>
+        <button type="button" data-i="11"><img src="media/cat-5.jpg" width="1050" height="1400" loading="lazy" alt="A tabby stretched out asleep on a car bonnet at night"></button>
+        <button type="button" data-i="12"><img src="media/heron-1.jpg" width="1050" height="1400" loading="lazy" alt="A grey heron standing in calm blue water near the shore"></button>
+        <button type="button" data-i="13"><img src="media/cat-6.jpg" width="1050" height="1400" loading="lazy" alt="A calico cat sitting on a wooden bench with one leg stretched out"></button>
+        <button type="button" data-i="14"><img src="media/cat-16.jpg" width="1050" height="1400" loading="lazy" alt="A tabby and white cat seen from above, looking into the camera"></button>
+        <button type="button" data-i="15"><img src="media/cat-11.jpg" width="1050" height="1400" loading="lazy" alt="A round ginger cat sitting on a paved sidewalk"></button>
+        <button type="button" data-i="16"><img src="media/cat-17.jpg" width="1050" height="1400" loading="lazy" alt="A calico cat grooming itself next to stacked drink crates"></button>
+        <button type="button" data-i="17"><img src="media/dove-1.jpg" width="1050" height="1400" loading="lazy" alt="A dove perched on a railing among bare branches"></button>
+        <button type="button" data-i="18"><img src="media/cat-21.jpg" width="1050" height="1400" loading="lazy" alt="A fluffy grey and white cat with blue eyes looking up on a night-time pavement"></button>
+        <button type="button" data-i="19"><img src="media/cat-14.jpg" width="1050" height="1400" loading="lazy" alt="A calico cat turning to look up, next to some dry food"></button>
+        <button type="button" data-i="20"><img src="media/cat-7.jpg" width="1050" height="1400" loading="lazy" alt="A black and white cat asleep beside an escalator handrail"></button>
+        <button type="button" data-i="21"><img src="media/cat-22.jpg" width="1050" height="1400" loading="lazy" alt="A black and white cat sleeping along the side of an escalator"></button>
+        <button type="button" data-i="22"><img src="media/heron-2.jpg" width="1050" height="1400" loading="lazy" alt="A heron on the shore rocks at night, with city lights on the water"></button>
+        <button type="button" data-i="23"><img src="media/cat-12.jpg" width="647" height="1400" loading="lazy" alt="A white cat with ginger and black patches looking sideways on cobblestones"></button>
+        <button type="button" data-i="24"><img src="media/cat-18.jpg" width="911" height="1400" loading="lazy" alt="A grey kitten with a red collar sitting at a workshop door"></button>
+        <button type="button" data-i="25"><img src="media/cat-19.jpg" width="1050" height="1400" loading="lazy" alt="A blurry close-up of a grey cat with a red collar, right up against the camera"></button>
+        <button type="button" data-i="26"><img src="media/gull-2.jpg" width="1050" height="1400" loading="lazy" alt="A young speckled seagull sitting on a paved terrace"></button>
+        <button type="button" data-i="27"><img src="media/cat-15.jpg" width="1050" height="1400" loading="lazy" alt="A tabby and white cat looking up beside red kilim stools"></button>
+        <button type="button" data-i="28"><img src="media/cat-23.jpg" width="1050" height="1400" loading="lazy" alt="A black and white cat resting on a leather chair"></button>
+      </div>
+    </div>
+    <div class="cat-view" role="group" aria-label="Enlarged photo" hidden>
+      <img class="cat-big" alt="">
+      <div class="cat-bar">
+        <button type="button" data-step="-1" aria-label="Previous photo">←</button>
+        <span class="cat-count" aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="Next photo">→</button>
+        <button type="button" class="cat-close">Back</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="sheet" id="sheet-thesis" aria-labelledby="st-title">
+    <div class="sheet-bar"><button type="button" class="sheet-x">Close</button></div>
+    <div class="sheet-body">
+      <img alt="Video camera on a tripod on a meeting room table, set up to record a study session">
+      <p class="k">Preliminary research · AHFE 2026</p>
+      <h2 id="st-title">Blind and Low Vision Users’ Experience with AI-Infused Banking Chatbots</h2>
+      <p class="paper"><a href="https://doi.org/10.54941/ahfe1007295" target="_blank" rel="noopener"><span>Read the conference paper</span></a></p>
+      <dl>
+        <dt>Advisor</dt><dd>Dr. Zeynep G. Karapars</dd>
+      </dl>
+
+      <p>Financial autonomy is still fragile for blind and low vision (BLV) users. They may need a sighted person’s help with basic banking tasks. Conversational interfaces could be a step forward because users can type or speak their requests instead of navigating menus and graphical elements.</p>
+      <p>We wanted to understand which AI-specific UX dimensions shape this kind of interaction. Little research has looked at this question in digital banking, and these dimensions are still under discussion even for sighted users.</p>
+      <p>In this preliminary study, we tested three banking chatbots with five participants across four scenarios. Four participants were blind and one had low vision. The findings range from easily fixable design mistakes to structural problems.</p>
+      <p>We hope that our design recommendations are also useful for R&amp;D teams that build AI-infused banking interfaces. We presented the preliminary findings at AHFE 2026 in Istanbul. We thank the Istanbul Dialogue Museum and its staff for their contribution.</p>
+
+      <h3>Method</h3>
+      <ol class="flow">
+        <li><span class="dot"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span><strong>Interview</strong><br>Banking habits</span></li>
+        <li class="loop"><p>Repeated for each of the 3 chatbots, in a varied order</p><ol><li><span class="dot"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></span><span><strong>Usability test</strong><br>4 banking tasks</span></li><li><span class="dot"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-6M12 20V4M19 20v-10"/></svg></span><span><strong>SUS</strong><br>Perceived usability</span></li></ol></li>
+        <li><span class="dot"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3 3 0 010 6M18 14c2 1 3 3 3 6"/></svg></span><span><strong>Interview</strong><br>In depth, semi-structured</span></li>
+        <li><span class="dot"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><span><strong>Analysis</strong><br>Two researchers, thematic, in Atlas.ti</span></li>
+      </ol>
+
+      <h3>Since the preliminary study</h3>
+      <p>I have since collected data from more participants for my thesis, and the analysis is ongoing.</p>
+      <p><strong>Conference paper on the preliminary findings</strong><br>Sözer, E., &amp; Karapars, Z. G. (2026). Blind and low vision users’ experience with AI-infused banking chatbots. AI-specific experience dimensions and system usability. AHFE International. <a href="https://doi.org/10.54941/ahfe1007295" style="overflow-wrap:anywhere" target="_blank" rel="noopener">doi.org/10.54941/ahfe1007295</a></p>
+    </div>
+  </dialog>
+  <dialog class="sheet" id="sheet-share" aria-labelledby="ss-title">
+    <div class="sheet-bar"><button type="button" class="sheet-x">Close</button></div>
+    <div class="sheet-body">
+      <img src="media/wall.jpg" alt="Handwritten cards, cardboard and a paper bag tied together with white string on a wire grid" loading="lazy" class="wide">
+      <p class="k">Research project · Özyeğin University · In progress</p>
+      <h2 id="ss-title">Share to Sustain</h2>
+      <dl>
+        <dt>Team</dt><dd>Damlasu Demir, Ekin Sözer, Yasemin Keyif, Yusuf Eren Kızmaz</dd>
+        <dt>Supervisors</dt><dd>Prof. Dr. Şebnem Timur, Assoc. Prof. Dr. Luca Orlandi</dd>
+      </dl>
+
+      <p>Many people already do small things that support sustainability but may not think of them in that way. We are studying how people can be supported to recognise, interpret and share these everyday practices, and what happens when they share them with each other.</p>
+      <p>We took our inspiration from Kırkyama, an Anatolian patchwork tradition that is familiar to many people in Türkiye. Our grandmothers joined leftover pieces of fabric and gave them a new use. Such solutions existed long before the word sustainability.</p>
+      <p>As a first step, we held a pilot workshop at Özyeğin University in December 2026. The poster asked, “Oops. I’m sustainable. What’s your everyday trick?” Students wrote their practices on reused paper, and the pieces were tied together on a wire grid to form a shared Kırkyama.</p>
+      <p>We are now developing a digital MVP to reach a larger group. We will analyse the data that we gather.</p>
+      <div class="clips">
+        <video muted loop playsinline preload="metadata" poster="media/clip-write.jpg" aria-label="A hand writes a practice on a small piece of paper"><source src="media/clip-write.mp4" type="video/mp4"></video>
+        <video muted loop playsinline preload="metadata" poster="media/clip-lap.jpg" aria-label="A person writes on a small card resting on their leg"><source src="media/clip-lap.mp4" type="video/mp4"></video>
+        <video muted loop playsinline preload="metadata" poster="media/clip-table.jpg" aria-label="Handwritten pieces tied together on a table"><source src="media/clip-table.mp4" type="video/mp4"></video>
+        <video muted loop playsinline preload="metadata" poster="media/clip-wall.jpg" aria-label="Handwritten pieces hanging on the wire grid"><source src="media/clip-wall.mp4" type="video/mp4"></video>
+      </div>
+      <button type="button" class="clips-toggle">Pause videos</button>
+      <img class="poster" src="media/poster.jpg" alt="Workshop poster that reads Oops. I’m sustainable. What’s your everyday trick?" loading="lazy">
+    </div>
+  </dialog>
+  <script>
+  (function(){
+  var photo=document.querySelector('.cards img');
+  document.querySelector('#sheet-thesis img').src=photo.src;
+  function shut(d){if(!d.open||d.classList.contains('out'))return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.close();return;}
+  d.classList.add('out');setTimeout(function(){d.classList.remove('out');d.close();},280);}
+  var y=0;
+  document.querySelectorAll('[data-sheet]').forEach(function(b){b.addEventListener('click',function(){
+  var d=document.getElementById(b.dataset.sheet);y=window.scrollY;d.classList.remove('full');d.showModal();d.scrollTop=0;if(d.id==='sheet-thesis')history.replaceState(null,'','#chatbots');
+  });});
+  document.querySelectorAll('.sheet').forEach(function(d){
+  d.querySelector('.sheet-x').addEventListener('click',function(){shut(d);});
+  d.addEventListener('scroll',function(){if(d.scrollTop>24)d.classList.add('full');else if(d.scrollTop<4)d.classList.remove('full');});
+  d.addEventListener('click',function(e){if(e.target===d){var r=d.getBoundingClientRect();if(e.clientY<r.top||e.clientX<r.left||e.clientX>r.right)shut(d);}});
+  d.addEventListener('cancel',function(e){e.preventDefault();shut(d);});
+  d.addEventListener('close',function(){if(d.id==='sheet-thesis'&&location.hash==='#chatbots')history.replaceState(null,'',location.pathname+location.search);d.querySelectorAll('video').forEach(function(v){v.pause();});window.scrollTo({top:y,behavior:'instant'});});
+  });
+  function fromHash(){if(location.hash==='#chatbots'&&!document.getElementById('sheet-thesis').open)document.querySelector('[data-sheet="sheet-thesis"]').click();}
+  window.addEventListener('hashchange',fromHash);fromHash();
+  })();
+  </script>
+  <a class="up" href="#top" aria-label="Back to top"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  <script>
+  (function(){
+  var u=document.querySelector('.up');
+  function f(){u.classList.toggle('show',window.scrollY>window.innerHeight*.6);}
+  window.addEventListener('scroll',f,{passive:true});f();
+  })();
+  </script>
+</div>
+<script>
+(function(){
+var d=document.getElementById('sheet-cats'),view=d.querySelector('.cat-view'),big=d.querySelector('.cat-big'),
+count=d.querySelector('.cat-count'),items=[].slice.call(d.querySelectorAll('.gal button')),i=0;
+function show(k){i=(k+items.length)%items.length;var img=items[i].firstElementChild;big.src=img.getAttribute('src');
+big.alt=img.alt;count.textContent=(i+1)+' / '+items.length;view.hidden=false;}
+function back(){view.hidden=true;items[i].scrollIntoView({block:'nearest'});items[i].focus({preventScroll:true});}
+function open(k){show(k);d.querySelector('.cat-close').focus({preventScroll:true});}
+items.forEach(function(t,k){t.addEventListener('click',function(){open(k);});});
+document.querySelectorAll('.cat[data-i]').forEach(function(t){t.addEventListener('click',function(){open(Number(t.dataset.i));});});
+d.querySelectorAll('[data-step]').forEach(function(b){b.addEventListener('click',function(){show(i+Number(b.dataset.step));});});
+d.querySelector('.cat-close').addEventListener('click',back);
+d.addEventListener('keydown',function(e){if(view.hidden)return;
+if(e.key==='Escape'){e.preventDefault();back();}else if(e.key==='ArrowLeft')show(i-1);else if(e.key==='ArrowRight')show(i+1);});
+d.addEventListener('close',function(){view.hidden=true;});
+})();
+</script>
+<script>
+(function(){
+var el=document.getElementById('role');
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var r=['Psychologist','Mixed Methods Researcher','User Researcher'],i=0,t;
+function start(){t=setInterval(function(){if(window.matchMedia('(hover: hover)').matches&&el.matches(':hover'))return;i=(i+1)%r.length;el.textContent=r[i];},2800);}
+el.textContent=r[0];el.disabled=false;start();
+el.addEventListener('click',function(){if(t){clearInterval(t);t=null;}else start();});
+})();
+</script>
+<script>
+(function(){
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('section').forEach(function(sec){var n=0;sec.querySelectorAll('h2,h3,p,li,article,.cats').forEach(function(el){if(el.tagName!=='ARTICLE'&&el.closest('article'))return;el.style.transitionDelay=Math.min(n++,6)*90+'ms';el.classList.add('rv');io.observe(el);});});
+})();
+</script>
+<script>
+(function(){
+var d=document.getElementById('sheet-share'),v=d.querySelectorAll('.clips video'),b=d.querySelector('.clips-toggle');
+function set(on){v.forEach(function(x){if(on){var p=x.play();if(p)p.catch(function(){});}else x.pause();});b.textContent=on?'Pause videos':'Play videos';b.dataset.on=on?'1':'';}
+document.querySelector('[data-sheet="sheet-share"]').addEventListener('click',function(){set(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);});
+b.addEventListener('click',function(){set(!b.dataset.on);});
+})();
+</script>
+</body>
+</html>
